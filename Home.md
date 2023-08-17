@@ -14,7 +14,7 @@ A falta de conscientização sobre o problema que afeta o meio ambiente, além d
 ***
 
 3. A descrição sucinta do produto de software que será produzido;
-Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência.
+Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência. Além de um sistema de pontos que incentiva o descarte correto.
 
 ***
 
