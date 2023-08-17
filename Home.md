@@ -28,4 +28,4 @@ A eficiência do software e a logística.
 
 ***
 
-6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).jhgjhg
+6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
