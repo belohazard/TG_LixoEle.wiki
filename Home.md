@@ -7,6 +7,7 @@ O lixo eletrônico tende a ser descartado incorretamente prejudicando o ambiente
 2. A razão ou justificativa para esta demanda;
 
 3. A descrição sucinta do produto de software que será produzido;
+Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência.
 
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 
