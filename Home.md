@@ -1,0 +1,9 @@
+Welcome to the TG0_LixoEle wiki!
+TG0 - Definição de demanda de desenvolvimento
+
+1. O problema ou oportunidade percebida;
+2. A razão ou justificativa para esta demanda;
+3. A descrição sucinta do produto de software que será produzido;
+4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
+5. Identifique os principais critérios de qualidade para o produto;
+6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
