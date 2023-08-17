@@ -31,3 +31,5 @@ A eficiência do software e a logística.
 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento):
 As empresas negarem a parceria;
 Mudança de leis;
+Empresas privadas recolherem seus produtos;
+Falta de conhecimento público sobre o lixo eletrônico.
