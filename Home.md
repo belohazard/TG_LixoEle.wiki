@@ -2,6 +2,7 @@ Welcome to the TG0_LixoEle wiki!
 TG0 - Definição de demanda de desenvolvimento
 
 1. O problema ou oportunidade percebida;
+O lixo eletrônico tende a ser descartado incorretamente prejudicando o ambiente, sua reciclagem pode ser lucrativa. 
 2. A razão ou justificativa para esta demanda;
 3. A descrição sucinta do produto de software que será produzido;
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
