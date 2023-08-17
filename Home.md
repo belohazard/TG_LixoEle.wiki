@@ -1,5 +1,4 @@
-Welcome to the TG0_LixoEle wiki!
-# TG0 - Definição de demanda de desenvolvimento
+# TG0 - Definição de demanda de desenvolvimento.
 
 ***
 
@@ -24,12 +23,9 @@ Todos aqueles que possuem equipamentos eletrônicos a serem descartados.
 ***
 
 5. Identifique os principais critérios de qualidade para o produto;
-A eficiência do software e a logística.
+A eficiência do software e a logística, incentivo e conscientização a ecologia, acessibilidade no manuseio do aplicativo.
 
 ***
 
-6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento):
-As empresas negarem a parceria;
-Mudança de leis;
-Empresas privadas recolherem seus produtos;
-Falta de conhecimento público sobre o lixo eletrônico.
+6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
+A negação da aceitação das empresas se afiliando, mudanças de lei, empresas privadas recolherem seus produtos, falta de conhecimento público sobre o lixo eletrônico.
