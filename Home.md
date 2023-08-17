@@ -9,7 +9,7 @@ O lixo eletrônico tende a ser descartado incorretamente prejudicando o ambiente
 ***
 
 2. A razão ou justificativa para esta demanda;
-A falta de conscientização sobre o problema que afeta o meio ambiente 
+A falta de conscientização sobre o problema que afeta o meio ambiente, além de poucas empresas tirando proveito do ramo que já não tem tanta visibilidade.
 
 ***
 
