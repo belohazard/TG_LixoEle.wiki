@@ -2,30 +2,36 @@
 
 ***
 
-1. O problema ou oportunidade percebida -
+1. O problema ou oportunidade percebida.
+
 O lixo eletrônico tende a ser descartado incorretamente prejudicando o ambiente, sua reciclagem pode ser lucrativa. 
 
 ***
 
-2. A razão ou justificativa para esta demanda -
+2. A razão ou justificativa para esta demanda.
+
 A falta de conscientização sobre o problema que afeta o meio ambiente, além de poucas empresas tirando proveito do ramo que já não tem tanta visibilidade.
 
 ***
 
-3. A descrição sucinta do produto de software que será produzido -
-Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência. Além de um sistema de pontos e parceria com empresas de fabricação de hardware para incentivar o descarte correto
+3. A descrição sucinta do produto de software que será produzido.
+
+Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência. Além de um sistema de pontos e parceria com empresas de fabricação de hardware para incentivar o descarte correto.
 
 ***
 
-4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto -
+4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto.
+
 Todos aqueles que possuem equipamentos eletrônicos a serem descartados.
 
 ***
 
-5. Identifique os principais critérios de qualidade para o produto -
+5. Identifique os principais critérios de qualidade para o produto.
+
 A eficiência do software e a logística, incentivo e conscientização a ecologia, acessibilidade no manuseio do aplicativo.
 
 ***
 
-6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento) -
+6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
+
 A negação da aceitação das empresas se afiliando, mudanças de lei, empresas privadas recolherem seus produtos, falta de conhecimento público sobre o lixo eletrônico.
