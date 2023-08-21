@@ -1,5 +1,6 @@
 # TG0 - Definição de demanda de desenvolvimento.
-
+Erik - Diego - Nicolas - Guilherme
+# Aplicativo de Lixo Eletrônico
 ***
 
 1. O problema ou oportunidade percebida.
