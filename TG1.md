@@ -1,4 +1,5 @@
-# Contexto e Diagrama de Caso de Uso no aplicativo 
+# TG1 - Contexto e Diagrama de Caso de Uso
+## Contexto e Diagrama de Caso de Uso no aplicativo 
 
 1. Usuário loga em sua conta.
 2. Usuário escolhe qual tipo de lixo quer descartar.
