@@ -10,4 +10,5 @@
 7. Sistema deposita os pontos da conta do usuário.
 8. Os pontos ficam a disposição do usuário para o uso no app.
 
+![Diagrama sem nome drawio (1)](https://github.com/belohazard/TG_LixoEle/assets/142526482/e854b13a-0e3b-489b-aeb6-c3e31e5ab123)
 
