@@ -1,6 +1,6 @@
 Welcome to the TG_LixoEle wiki!
 Team: 
-Erik Salomão ()
-Diego Estevão ()
-Guilherme de souza ()
+Erik Salomão (32333048)
+Diego Estevão (32361262)
+Guilherme de Souza (42016061)
 Nicolas Gonçalves (3233590)
