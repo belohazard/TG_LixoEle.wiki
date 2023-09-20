@@ -9,5 +9,5 @@ Verificar seu comprovante após o descarte a fim de receber seus pontos promocio
 O usuário pode também verificar apenas o mapa ou seu saldo de pontos.
 
 
-![Diagrama sem nome drawio (1)](https://github.com/belohazard/TG_LixoEle/assets/142526482/e854b13a-0e3b-489b-aeb6-c3e31e5ab123)
 
+![tg1 drawio](https://github.com/belohazard/TG_LixoEle/assets/142526482/7b58a3ee-0b9e-4181-9273-efba914474e2)
